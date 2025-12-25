@@ -1,0 +1,40 @@
+/* Write your CSS code here. */
+.main_container {
+  background: linear-gradient(to right, #ffeeee, #ffc0bb);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.card_container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 10px;
+}
+.list_container {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  list-style-type:none;
+}
+.icon {
+  width: 150px;
+  margin: 20px;
+  border-width:0px;
+  padding:10px;
+}
+.second_container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+.button {
+  border-width: 0px;
+  max-width: 200px;
+}
